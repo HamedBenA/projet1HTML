@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Portfolio</title>
+</head>
+<body>
+
+  <!-- 🧭 Barre de navigation -->
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 🏠 Section Accueil -->
+  <section id="home">
+    <h1>Bienvenue sur mon portfolio</h1>
+    <p>Je suis un développeur web passionné par la création de sites modernes et efficaces.</p>
+  </section>
+
+  <!-- 👤 Section About -->
+  <section id="about">
+    <h2>À propos de moi</h2>
+    <p>Je m'appelle Hamed Ben Abdallah et j'aime le développement web et le design.</p>
+    <img src="./assets/Lion_d'Afrique.jpg" alt="Photo de profil" width="200">
+  </section>
+
+  <!-- 💼 Section Work -->
+  <section id="work">
+    <h2>Mes projets</h2>
+    <ul>
+      <li>Projet 1 – Site vitrine</li>
+      <li>Projet 2 – Application web</li>
+      <li>Projet 3 – Portfolio personnel</li>
+    </ul>
+  </section>
+
+  <!-- 📝 Section Resume -->
+  <section id="resume">
+    <h2>Mon parcours</h2>
+    <table border="1">
+      <tr>
+        <th>Année</th>
+        <th>Formation / Expérience</th>
+      </tr>
+      <tr>
+        <td>2023</td>
+        <td>Formation GoMyCode</td>
+      </tr>
+      <tr>
+        <td>2024</td>
+        <td>Stage en développement web</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- 📩 Section Contact (avec formulaire HTML) -->
+  <section id="contact">
+    <h2>Contactez-moi</h2>
+    <form>
+      <label>Nom :</label><br>
+      <input type="text" name="nom" required><br><br>
+
+      <label>Email :</label><br>
+      <input type="email" name="email" required><br><br>
+
+      <label>Message :</label><br>
+      <textarea name="message" rows="5"></textarea><br><br>
+
+      <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- 🎬 Vidéo ou audio -->
+  <section>
+    <h2>Ma vidéo de présentation</h2>
+    <video controls width="400">
+      <source src="./assets/video.mp4" type="video/mp4">
+      Votre navigateur ne supporte pas la vidéo.
+    </video>
+  </section>
+
+  <!-- ⚓ Pied de page -->
+  <footer>
+    <p>© 2025 Mon Portfolio - Créé avec ❤️ par Hamed Ben Abdallah</p>
+  </footer>
+
+</body>
+</html>
