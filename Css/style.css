@@ -1,0 +1,17 @@
+nav ul {
+    list-style: none;
+    padding: 0;
+
+}
+nav ul li {
+    display: inline;
+    margin-right: 15px;
+}
+body {
+   font-family: "Roboto", sans-serif;
+
+}
+.about-me{
+    background-color: blueviolet;
+    padding: 20px;
+}
